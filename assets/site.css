@@ -299,3 +299,8 @@ html[data-theme=light] .hnlab{background:rgba(255,253,244,.88);color:#0b2e3a;bor
  .panel{padding-inline:14px}.loop{padding-inline:14px}
  .drawer{padding:8px}.drawerbox{padding:20px 16px}
 }
+
+/* Full product names 2027-01-02 */
+.pbody h3{font-size:clamp(15px,1.35vw,19px);line-height:1.28;overflow-wrap:break-word}
+.detail h3{font-size:24px}
+@media(max-width:560px){.pbody h3{font-size:16px}}
