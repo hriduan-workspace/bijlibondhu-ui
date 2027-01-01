@@ -1,0 +1,15 @@
+{
+ "name": "BijliBondhu",
+ "short_name": "BijliBondhu",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#06181a",
+ "theme_color": "#0a2e30",
+ "icons": [
+  {
+   "src": "assets/icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
