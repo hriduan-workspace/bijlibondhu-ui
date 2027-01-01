@@ -108,3 +108,8 @@ form label{display:block;font-weight:700;margin:14px 0}form input,form textarea{
 .home-grid .pcard{flex:0 0 calc((100% - 72px)/5);scroll-snap-align:start}
 @media(max-width:1180px){.home-grid .pcard{flex-basis:calc((100% - 36px)/3)}}
 @media(max-width:620px){.home-grid .pcard{flex-basis:72%}.tools{gap:6px}.pillbtn{font-size:12px}}
+
+.heromap{background-size:cover;background-position:center;border-radius:22px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.hlab{position:absolute;z-index:3;font-size:13px;font-weight:700;color:#eaffea;text-shadow:0 1px 10px #02141a;white-space:nowrap}
+html[data-theme=light] .heromap{filter:brightness(1.12) saturate(.92)}
+@media(max-width:620px){.hlab{font-size:10.5px}}
