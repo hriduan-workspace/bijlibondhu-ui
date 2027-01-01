@@ -113,3 +113,92 @@ form label{display:block;font-weight:700;margin:14px 0}form input,form textarea{
 .hlab{position:absolute;z-index:3;font-size:13px;font-weight:700;color:#eaffea;text-shadow:0 1px 10px #02141a;white-space:nowrap}
 html[data-theme=light] .heromap{filter:brightness(1.12) saturate(.92)}
 @media(max-width:620px){.hlab{font-size:10.5px}}
+
+/* Anti-glitch hardening 2027-01-01: precise positioning at every width */
+[hidden]{display:none!important}
+html,body{overflow-x:clip;max-width:100%}
+img,svg,video{max-width:100%}
+.wrap{width:100%}
+.topin{flex-wrap:nowrap;min-width:0}
+.logo{min-width:0}.ltext{white-space:nowrap}
+.nav{min-width:0}.nav a{white-space:nowrap}
+.tools{flex:none;min-width:0}
+.pillbtn,.iconbtn,.cta,.outline,.addbtn{min-height:44px}
+.iconbtn{min-width:44px}
+.eyebrow{max-width:100%;line-height:1.5}
+h1,h2,h3,p,small,strong,b{overflow-wrap:break-word}
+.herogrid{min-width:0}.herotext,.heromap{min-width:0}
+.heromap{aspect-ratio:16/11;min-height:0;overflow:hidden}
+.hlab{max-width:42%;text-shadow:0 1px 10px #02141a,0 0 3px #02141a}
+.livegrid{max-width:calc(100% - 16px)}
+.stats{min-width:0}.stat{min-width:0}.stat>div{min-width:0}.stat b{font-size:clamp(19px,1.7vw,24px)}
+.sec-head{gap:16px;flex-wrap:wrap}.sec-head>div{min-width:0}.sec-head a{white-space:nowrap;padding:10px 0}
+.home-grid{scroll-padding-inline:2px;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.pcard{min-width:0}.pimg{height:auto;aspect-ratio:4/3;background-position:center 42%}
+.pbody{min-width:0}.plink{display:inline-block;padding:6px 0}
+.panel{min-width:0}.steps{min-width:0}.step{min-width:0}
+.loopfoot{gap:14px;flex-wrap:wrap}
+.dp-head{flex-wrap:wrap}.dp-grid>*{min-width:0}.metrics>*{min-width:0}
+.pack{min-width:0;padding-right:64px}.pack b{font-size:clamp(34px,3vw,42px)}
+.pagehead{padding-inline:0}
+.searchrow input{min-width:0}.searchrow span{flex:none}
+.foot nav{flex-wrap:wrap}.footin>*{min-width:0}
+.drawerbox{max-height:calc(100dvh - 36px)}
+form input,form textarea{max-width:100%}
+@media(max-width:1240px){.nav{gap:15px;margin-left:6px}.nav a{font-size:13.5px}.topin{gap:14px}}
+@media(max-width:1080px){
+ .nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:4px;background:var(--panel);padding:14px 28px 18px;border-bottom:1px solid var(--line);box-shadow:var(--shadow);margin:0}
+ .nav.open{display:flex}.nav a{padding:12px 2px;font-size:15px}
+ .burger{display:grid;place-items:center}
+ .herogrid{grid-template-columns:1fr;padding-top:38px}
+ .heromap{aspect-ratio:16/10;max-height:560px}
+ .stats{grid-template-columns:1fr 1fr;gap:22px 8px}.stat{border:0;padding:0 16px}
+ .dashpack{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr;gap:10px}.arrow{transform:rotate(90deg)}
+ .tiers{grid-template-columns:1fr}
+}
+@media(max-width:760px){
+ .wrap{padding-inline:18px}
+ .tools .cta{display:none}
+ .panel{padding:24px 20px}
+ .dp-grid{grid-template-columns:1fr}
+ .metrics{grid-template-columns:1fr 1fr}
+ .packrow{grid-template-columns:1fr}
+ .pgrid:not(.home-grid){grid-template-columns:1fr 1fr;gap:12px}
+ .home-grid .pcard{flex-basis:min(76%,300px)}
+ .heromap{aspect-ratio:4/3}
+ .livegrid{width:158px;padding:10px 12px;top:8px;right:8px}
+ .hlab{font-size:10.5px}
+ .sec-head h2,.panel h2{font-size:26px}
+ .searchrow{flex-wrap:wrap}.searchrow input{flex:1 1 100%}
+}
+@media(max-width:560px){
+ .topin{gap:8px;min-height:66px}
+ .shield{width:38px;height:38px;font-size:20px}
+ .ltext{font-size:18px}.ltext small{font-size:7.5px}
+ .tools{gap:6px}.tools .pillbtn{padding:0 9px;font-size:12px}
+ .iconbtn{width:44px}
+ .stats{grid-template-columns:1fr;padding:20px 18px;gap:18px}.stat{padding:0}
+ .pgrid:not(.home-grid){grid-template-columns:1fr}
+ .herobtns .cta,.herobtns .outline{width:100%;justify-content:center}
+ h1{font-size:clamp(38px,11.5vw,52px)}
+ .herotext p{font-size:16.5px}
+ .eyebrow{font-size:10.5px;letter-spacing:.08em}
+ .footin{flex-direction:column;gap:18px}
+}
+@media(max-width:400px){
+ .ltext small{display:none}
+ .tools #searchBtn{display:none}
+ .heromap{aspect-ratio:1/1}
+ .livegrid{width:142px}
+ .hlab{font-size:9.5px}
+ .metrics{grid-template-columns:1fr}
+ .pack{padding-right:20px}.pack span{display:none}
+ .drawer{padding:10px}.drawerbox{padding:22px 18px}
+}
+@media(min-width:1900px){.heromap{max-height:640px}.pimg{aspect-ratio:16/10}}
+@media(max-width:460px){
+ .topin{flex-wrap:wrap;padding-top:10px;padding-bottom:10px;row-gap:8px}
+ .tools{order:3;width:100%;margin-left:0;justify-content:flex-end}
+ .logo{margin-right:auto}
+}
