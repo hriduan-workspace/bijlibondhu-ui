@@ -14,3 +14,5 @@ Empty `baseUrl` means the live runtime origin gets used automatically.
 
 ## Concept-exact pass 2027-01-01
 Homepage rebuilt to the approved Atlas anatomy: header with language plus theme plus search plus cart, hero with glowing Bangladesh network map plus Live Grid card, four-stat strip, five-visible product row with scroll to all seven, suggestion approval loop, dashboard preview beside pack discounts. Dark plus light twins share identical modules in identical order. Product previews embedded as compressed WebP data URIs in assets/images.css.
+
+Map boundary: Bangladesh ADM0 outline rendered from geoBoundaries gbOpen data (William and Mary geoLab), CC BY 4.0. Runfola et al. 2020, PLoS ONE 15(4) e0231866.
