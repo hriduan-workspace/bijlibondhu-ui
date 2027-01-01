@@ -11,3 +11,6 @@ Routes: home plus products plus dashboard plus how-it-works plus about plus cont
 3. Run `python3 tools/make-sitemap.py` to refresh sitemap plus robots.
 4. Push. Canonical plus Open Graph plus share links plus structured data update from that one value.
 Empty `baseUrl` means the live runtime origin gets used automatically.
+
+## Concept-exact pass 2027-01-01
+Homepage rebuilt to the approved Atlas anatomy: header with language plus theme plus search plus cart, hero with glowing Bangladesh network map plus Live Grid card, four-stat strip, five-visible product row with scroll to all seven, suggestion approval loop, dashboard preview beside pack discounts. Dark plus light twins share identical modules in identical order. Product previews embedded as compressed WebP data URIs in assets/images.css.

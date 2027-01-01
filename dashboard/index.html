@@ -1,28 +1,52 @@
-<!DOCTYPE html><html lang="en" data-theme="dark"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard | BijliBondhu</title>
-<meta name="description" content="BijliBondhu dashboard with honest no-data state until a real device connects."><link rel="canonical" href="./">
-<meta property="og:title" content="Dashboard | BijliBondhu"><meta property="og:description" content="BijliBondhu dashboard with honest no-data state until a real device connects."><meta property="og:type" content="website"><meta property="og:url" content="./">
+<!doctype html><html lang="en" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboards | BijliBondhu</title><meta name="description" content="Real-data-only BijliBondhu dashboards with honest no-data states until hardware connects.">
+<link rel="canonical" href="./"><meta property="og:title" content="Dashboards | BijliBondhu">
+<meta property="og:description" content="Real-data-only BijliBondhu dashboards with honest no-data states until hardware connects."><meta property="og:url" content="./"><meta property="og:type" content="website">
 <link rel="icon" href="../assets/icon.svg"><link rel="manifest" href="../manifest.webmanifest">
-<link rel="stylesheet" href="../assets/site.css"><script src="../assets/site-config.js"></script><script src="../assets/site.js" defer></script><script type="application/ld+json" id="bb-structured">{"@context":"https://schema.org","@type":"Organization","name":"BijliBondhu"}</script></head>
-<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap nav">
-<a class="brand" href="../"><span class="logo">⚡</span><span>BijliBondhu<small>স্মার্ট এনার্জি • SMART ENERGY</small></span></a>
-<button class="pill burger" id="burger" aria-expanded="false" aria-label="Menu">☰</button>
-<nav class="links" id="links" aria-label="Main"><a href="../products/" data-bn="পণ্য">Products</a><a href="../dashboard/" aria-current=page data-bn="ড্যাশবোর্ড">Dashboards</a><a href="../how-it-works/" data-bn="কীভাবে কাজ করে">How it works</a><a href="../about/" data-bn="সাশ্রয়">Savings</a><a href="../contact/" data-bn="সহায়তা">Support</a></nav>
-<div class="tools"><button class="pill" id="langBtn">বাংলা</button><button class="pill" id="themeBtn">☀ Light</button>
-<a class="pill" href="../contact/" aria-label="Pre-order interest list">🛒 <span id="cartCount">0</span></a>
-<a class="cta" href="../products/" data-bn="পণ্য দেখুন →">Explore products →</a></div></div></header><main id="main" class="wrap"><section class="hero" style="grid-template-columns:1fr"><div><span class="eyebrow">● Real data only</span>
-<h1>Your home,<br><span class="u">measured</span> honestly.</h1>
-<p class="lede">No device connected yet. Readings appear only after a real bridge pairs with this dashboard.</p></div></section>
-<section class="split"><div class="panel" style="margin:0"><h2>Today</h2><div class="nodata"><h3>No live data yet</h3>
-<p>Battery — · Load — · Mains —</p><p>Dashes stay in place of invented numbers.</p></div></div>
-<div class="panel" style="margin:0"><h2>Connect device</h2><p class="lede">One-time setup pairs the bridge then opens the right dashboard automatically.</p>
-<form id="interestForm"><label>Bridge address<input name="bridge" placeholder="bijlibondhu.local" autocomplete="off"></label>
-<label>Pairing code<input name="code" inputmode="numeric" maxlength="6" placeholder="6 digits" autocomplete="one-time-code"></label>
-<button class="cta" type="submit">Save setup interest</button><p id="formMsg" role="status"></p></form></div></section><section class="panel"><h2 data-bn="পরামর্শ ও অনুমোদনের ধাপ">Suggestion and approval loop</h2>
-<p class="lede">The system recommends. You approve. Nothing important moves without your tap.</p>
-<div class="steps"><div class="step"><div class="ring">💡</div><h3>1. System recommends</h3><p>Priority loads with one clear savings step.</p></div><div class="arrow">→</div>
-<div class="step"><div class="ring">🛡</div><h3>2. You approve</h3><p>One tap inside the dashboard.</p></div><div class="arrow">→</div>
-<div class="step"><div class="ring">⚡</div><h3>3. BijliBondhu acts</h3><p>It switches then logs the measured result.</p></div></div>
-<p class="note">Every action stays logged. Weekly report included. You stay in control.</p></section></main><footer><div class="wrap foot"><span>© <span id="yr"></span> BijliBondhu. Made for homes in Bangladesh.</span>
-<nav><a href="../about/">About</a> · <a href="../how-it-works/">How it works</a> · <a href="../contact/">Support</a></nav>
-<a data-share href="#" target="_blank" rel="noopener">Share</a> · <span>Design stage. Hardware stays unbuilt until bench proof passes.</span></div></footer></body></html>
+<link rel="stylesheet" href="../assets/site.css"><link rel="stylesheet" href="../assets/images.css">
+<script id="bb-structured" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"BijliBondhu","url":"./"}</script>
+</head><body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap topin">
+<a class="logo" href=".././" aria-label="BijliBondhu home"><span class="shield">⚡</span><span class="ltext">Bijli<b>Bondhu</b><small>স্মার্ট এনার্জি • SMART ENERGY</small></span></a>
+<nav class="nav" id="links" aria-label="Main">
+<a href="../products/" class="">Products</a><a href="../dashboard/" class="on">Dashboards</a><a href="../how-it-works/" class="">How it works</a><a href="../how-it-works/#savings" class="">Savings</a><a href="../contact/" class="">Support</a>
+</nav>
+<div class="tools">
+<button id="langBtn" class="pillbtn" aria-label="Switch language">বাংলা</button>
+<button id="themeBtn" class="pillbtn" aria-label="Switch theme">☀ Light</button>
+<button id="searchBtn" class="iconbtn" aria-label="Search products">⌕</button>
+<button id="cartBtn" class="iconbtn cartb" aria-label="Open cart">🛒<span id="cartCount">0</span></button>
+<a class="cta" href="../products/">Explore products →</a>
+<button id="burger" class="iconbtn burger" aria-label="Menu" aria-expanded="false">☰</button>
+</div></div>
+<div class="wrap searchrow" id="searchRow" hidden><input id="searchInput" type="search" placeholder="Search products. Try solar, pump, flora…" aria-label="Search products"><span id="searchMsg"></span></div>
+</header><main id="main"><section class="wrap pagehead"><span class="eyebrow">▦ REAL DATA ONLY</span><h1>Dashboards</h1><p>Each product gets its own dashboard. Readings come only from connected hardware. Empty states stay honest.</p></section>
+<section class="wrap dashpack"><div class="panel dashprev"><div class="dp-head"><h2>Live dashboard</h2><span class="realpill">● REAL DATA ONLY</span></div>
+<div class="dp-box"><div class="dp-top">Today — No device connected yet</div><div class="dp-grid">
+<svg viewBox="0 0 200 130" class="house" aria-hidden="true"><path d="M20 110V60L100 15L180 60V110" fill="none" stroke="currentColor" stroke-dasharray="5 5"/><path d="M35 95 Q60 80 85 92 T140 88 T185 78" fill="none" stroke="currentColor"/></svg>
+<div><h3>No live data yet</h3><p>Battery charge, load, mains state, backup estimate and savings stay blank until a real bridge reports them. Nothing here gets simulated.</p>
+<a class="outline" href="../how-it-works/">See how it works</a></div></div>
+<div class="metrics"><div><small>Battery</small><b>—</b></div><div><small>Load</small><b>—</b></div><div><small>Mains</small><b>—</b></div><div><small>Backup</small><b>—</b></div></div>
+</div></div>
+<div class="panel"><h2>Connect hardware</h2><p class="sub">One-time setup, then the right dashboard opens by itself.</p>
+<ol class="connect"><li>Power the bridge beside your IPS.</li><li>Join the setup network shown on the device label.</li><li>Enter the six-digit pairing code once.</li><li>The matching dashboard opens automatically.</li></ol>
+<p class="note">Pairing code travels in a header, never in a web address. Five wrong tries lock pairing for a while.</p></div></section>
+<section class="wrap"><div class="panel loop">
+<h2>Suggestion and approval loop</h2><p class="sub">System recommends, you approve. No auto decisions.</p>
+<div class="steps">
+<div class="step"><span class="stepic">💡</span><b><i>1</i> System recommends</b><small>Priority loads, savings tip</small></div><span class="arrow">→</span>
+<div class="step"><span class="stepic">🛡</span><b><i>2</i> You approve</b><small>One tap in dashboard</small></div><span class="arrow">→</span>
+<div class="step"><span class="stepic">⚡</span><b><i>3</i> BijliBondhu acts</b><small>Switches, logs saving</small></div>
+</div><div class="loopfoot"><span>Every action logged • Weekly report • You stay in control</span><span>🔒</span></div></div></section></main><footer class="foot"><div class="wrap footin">
+<div><b>BijliBondhu</b> — Made for homes in Bangladesh<br><small>Design and code stage. Hardware stays unbuilt. Prices stay targets until bench proof and costing finish.</small>
+<div class="sisters">Sister ventures: Punom Research • SwiftHaul • Omor Consortium <small>(live links pending approval)</small></div></div>
+<nav aria-label="Footer"><a href="../about/">About</a><a href="../contact/">Privacy</a><a href="../contact/">Terms</a><a href="../contact/">Support</a><a data-share href="#">Share</a><span>EN</span></nav>
+</div><div class="wrap copy">© <span id="yr">2027</span> BijliBondhu — Every home. One energy universe.</div></footer>
+<div class="drawer" id="cartDrawer" hidden role="dialog" aria-label="Cart"><div class="drawerbox">
+<button class="x" id="cartClose" aria-label="Close cart">×</button><h2>Your cart</h2><div id="cartItems">Cart is empty.</div>
+<div class="ctotal" id="cartTotal"></div>
+<form id="interestForm"><label>Name<input name="name" required></label><label>Mobile<input name="mobile" required></label><label>Address<textarea name="address" required></textarea></label>
+<button class="cta wide" type="submit">Save pre-order interest</button><p id="formMsg" role="status"></p><small>Pre-order interest only. No payment gets taken here.</small></form>
+</div></div>
+<script src="../assets/site-config.js"></script><script src="../assets/site.js"></script></body></html>
