@@ -46,7 +46,6 @@ var base=cfg?cfg.replace(/\/$/,''):location.origin;
 var pageUrl=base+location.pathname;
 var c=document.querySelector('link[rel=canonical]');if(c)c.href=pageUrl;
 var og=document.querySelector('meta[property="og:url"]');if(og)og.content=pageUrl;
-document.querySelectorAll('[data-share]').forEach(function(a){a.href='https://wa.me/?text='+encodeURIComponent(document.title+' '+pageUrl);});
 var sd=document.getElementById('bb-structured');if(sd){try{var j=JSON.parse(sd.textContent);j.url=base+'/';sd.textContent=JSON.stringify(j);}catch(e){}}
 var y=document.getElementById('yr');if(y)y.textContent=new Date().getFullYear();
 });})();

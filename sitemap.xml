@@ -2,6 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>./</loc></url>
 <url><loc>./products/</loc></url>
+<url><loc>./products/bijlibondhu/</loc></url>
+<url><loc>./products/bijlibondhu-lite/</loc></url>
+<url><loc>./products/bijlibondhu-solar-12v/</loc></url>
+<url><loc>./products/bijlibondhu-solar-24v/</loc></url>
+<url><loc>./products/bijlibondhu-aqua/</loc></url>
+<url><loc>./products/bijlibondhu-smart-farm/</loc></url>
+<url><loc>./products/bijlibondhu-flora/</loc></url>
 <url><loc>./dashboard/</loc></url>
 <url><loc>./how-it-works/</loc></url>
 <url><loc>./about/</loc></url>
