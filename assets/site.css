@@ -259,3 +259,43 @@ html[data-theme=light] .enpill{color:#8a5f10}
 .hnlab{font-size:12.5px;font-weight:700;color:#eaffea;white-space:nowrap;background:rgba(3,26,32,.6);padding:3px 9px;border-radius:999px;border:1px solid rgba(166,226,46,.35)}
 html[data-theme=light] .hnlab{background:rgba(255,253,244,.88);color:#0b2e3a;border-color:#c4ae72}
 @media(max-width:620px){.hnic{width:30px;height:30px}.hnic svg{width:15px;height:15px}.hnode.big .hnic{width:42px;height:42px}.hnode.big .hnic svg{width:22px;height:22px}.hnlab{font-size:9.5px;padding:2px 6px}.hnode{gap:5px}}
+
+/* Phone footer audit 2027-01-02 */
+.foot{padding-bottom:calc(24px + env(safe-area-inset-bottom,0px));overflow-wrap:break-word}
+.footin{row-gap:20px}.footin>div{flex:1 1 320px;max-width:640px;line-height:1.55}
+.foot nav{flex:0 1 auto;row-gap:6px;column-gap:8px;align-items:center}
+.foot nav a{display:inline-flex;align-items:center;min-height:44px;padding:6px 10px;border-radius:999px}
+.foot nav a:hover{background:color-mix(in srgb,var(--lime) 14%,transparent)}
+.sisters{line-height:1.6;overflow-wrap:anywhere}
+.copy{border-top:1px solid var(--line);padding-top:16px;line-height:1.6;overflow-wrap:break-word}
+.loopfoot{line-height:1.55}
+.drawer{padding-bottom:calc(18px + env(safe-area-inset-bottom,0px))}
+@media(max-width:760px){
+ .foot{padding-top:26px}.footin{flex-direction:column;gap:14px}
+ .footin>div{flex:none;max-width:100%}
+ .foot nav{width:100%;margin-left:-10px}
+ .panel{padding-inline:18px}.loop{padding-inline:18px}
+ .sec-head{align-items:flex-start}
+ .pbody h3{overflow-wrap:anywhere}.price{overflow-wrap:anywhere}
+ .addbtn{white-space:normal;line-height:1.3}
+}
+@media(max-width:560px){
+ .hnic{width:34px;height:34px}.hnic svg{width:17px;height:17px}
+ .hnode.big .hnic{width:46px;height:46px}.hnode.big .hnic svg{width:24px;height:24px}
+ .hnode{gap:5px}.hnlab{font-size:10px;padding:2px 6px}
+ .hn-inv,.hn-pump{flex-direction:row-reverse;transform:translate(-100%,-50%)}
+ .livegrid{max-width:48%}
+ .tools{justify-content:space-between}
+ .stats{padding-inline:16px}.stat{gap:12px}
+ .metrics div{padding:12px}.metrics b{font-size:22px}
+ .pack{padding:18px}.packnote{max-width:100%}
+ .foot nav a{padding-inline:9px}
+}
+@media(max-width:360px){
+ .wrap{padding-inline:14px}
+ .hnlab{font-size:9px;padding:2px 5px}
+ .livegrid{width:132px;padding:9px 10px}.lg-note{display:none}
+ .foot nav{column-gap:2px}.foot nav a{font-size:13.5px;padding-inline:7px}
+ .panel{padding-inline:14px}.loop{padding-inline:14px}
+ .drawer{padding:8px}.drawerbox{padding:20px 16px}
+}
