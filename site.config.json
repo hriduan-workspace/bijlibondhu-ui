@@ -1,0 +1,4 @@
+{
+  "baseUrl": "",
+  "note": "Set baseUrl once when custom domain or hosting is ready. Empty means dynamic runtime origin."
+}

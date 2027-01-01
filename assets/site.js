@@ -9,5 +9,9 @@ var bg=document.getElementById('burger');if(bg)bg.onclick=function(){var l=docum
 var cart=JSON.parse(localStorage.getItem('bb-interest')||'[]');var cc=document.getElementById('cartCount');if(cc)cc.textContent=cart.length;
 document.querySelectorAll('[data-interest]').forEach(function(b){b.onclick=function(){cart.push(b.dataset.interest);localStorage.setItem('bb-interest',JSON.stringify(cart));if(cc)cc.textContent=cart.length;b.textContent='Saved ✓';};});
 var f=document.getElementById('interestForm');if(f)f.onsubmit=function(e){e.preventDefault();localStorage.setItem('bb-contact',JSON.stringify(Object.fromEntries(new FormData(f))));document.getElementById('formMsg').textContent='Saved on this device. No payment was taken.';};
-var c=document.querySelector('link[rel=canonical]');if(c)c.href=location.origin+location.pathname;
+var cfg=(window.BB_SITE_CONFIG||{}).baseUrl||'';var base=cfg?cfg.replace(/\/$/,''):location.origin;var pageUrl=base+location.pathname;
+var c=document.querySelector('link[rel=canonical]');if(c)c.href=pageUrl;
+var og=document.querySelector('meta[property="og:url"]');if(og)og.content=pageUrl;
+document.querySelectorAll('[data-share]').forEach(function(a){a.href='https://wa.me/?text='+encodeURIComponent(document.title+' '+pageUrl);});
+var sd=document.getElementById('bb-structured');if(sd){try{var j=JSON.parse(sd.textContent);j.url=base+'/';sd.textContent=JSON.stringify(j);}catch(e){}}
 var y=document.getElementById('yr');if(y)y.textContent=new Date().getFullYear();});})();
