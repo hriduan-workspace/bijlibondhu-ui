@@ -14,7 +14,7 @@ var total=c.reduce(function(s,i){return s+i.price*i.qty},0);
 document.getElementById('cartTotal').textContent='Target total ৳'+total.toLocaleString('en-IN')+' — pre-order interest only, no payment taken.';}
 document.addEventListener('DOMContentLoaded',function(){applyLang();renderCart();
 var tb=document.getElementById('themeBtn');
-function themeLabel(){if(tb)tb.textContent=t==='dark'?'☀ Light':'● Dark';}
+function themeLabel(){if(tb)tb.innerHTML=(t==='dark'?'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.5 4.5l1.5 1.5M18 18l1.5 1.5M19.5 4.5 18 6M6 18l-1.5 1.5"/></svg> Light':'<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/></svg> Dark');}
 themeLabel();
 if(tb)tb.onclick=function(){t=t==='dark'?'light':'dark';document.documentElement.dataset.theme=t;localStorage.setItem('bb-theme',t);themeLabel();};
 var lb=document.getElementById('langBtn');if(lb)lb.onclick=function(){lang=lang==='bn'?'en':'bn';localStorage.setItem('bb-lang',lang);applyLang();};
