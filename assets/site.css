@@ -247,3 +247,5 @@ html[data-theme=light] .enpill{color:#8a5f10}
 @media(max-width:460px){.topin{min-height:0}.livegrid{width:142px}.hlab{padding:2px 6px}}
 
 .pack{justify-content:space-between;gap:8px}.pack small{margin-top:10px;line-height:1.5}
+
+.dashpack{align-items:start}.packrow{flex:none}.pack{justify-content:flex-start}
